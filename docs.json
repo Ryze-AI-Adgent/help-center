@@ -53,7 +53,6 @@
         "group": "Billing",
         "pages": [
           "billing/overview",
-          "billing/referral-program",
           "billing/faq"
         ]
       },
