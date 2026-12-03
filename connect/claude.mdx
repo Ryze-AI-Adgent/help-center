@@ -3,21 +3,13 @@ title: "Connect to Claude"
 description: "Set up the Ryze connector in Claude and verify it works"
 ---
 
-This connects Ryze to Claude so you can list accounts, pull reports, and make changes from chat. It takes about 30 seconds.
+Connect Ryze to Claude to request reports from the ad accounts you've linked.
 
-<Note>
-Use **Claude Desktop** for the most reliable connection. The web version (claude.ai) works too, but it can time out on slower connections — if something stalls, switch to Desktop.
-</Note>
+## Step 1: Open the Ryze connector
 
-## Step 1 — Generate your connection key
+Open [Ryze AI in the Claude connector directory](https://claude.ai/directory/ryze-ai) and add it. Then continue to [Authorize access and verify](#step-3-authorize-access-and-verify). To add it manually as a custom connector, follow Step 2 instead.
 
-In your Ryze dashboard, open the **Ryze MCP (Claude Connector)** section at [app.get-ryze.ai/integrations](https://app.get-ryze.ai/integrations). Under **Connection keys**, name the key (e.g. "Claude Desktop"), click **Generate Key**, and copy it.
-
-<Frame>
-  <img src="/images/connection-key.png" alt="Generate a connection key in the Ryze dashboard" />
-</Frame>
-
-## Step 2 — Add the connector in Claude
+## Step 2: Add the connector in Claude
 
 <Steps>
   <Step title="Open Settings">
@@ -27,35 +19,32 @@ In your Ryze dashboard, open the **Ryze MCP (Claude Connector)** section at [app
     </Frame>
   </Step>
   <Step title="Go to Connectors → Customize">
-    Open **Connectors**. They now live under **Customize** — click that link.
+    Select **Customize**, then open **Connectors**.
     <Frame>
       <img src="/images/claude-connectors-moved.png" alt="Connectors have moved to Customize" />
     </Frame>
   </Step>
   <Step title="Add a custom connector">
-    In **Customize → Connectors**, click the **+** to add one.
+    In **Customize → Connectors**, click **+** to add a connector.
     <Frame>
       <img src="/images/claude-add-connector.png" alt="Add a custom connector with the plus button" />
     </Frame>
   </Step>
   <Step title="Enter the details">
-    Name it **Ryze AI** and paste the URL `https://mcp.get-ryze.ai/mcp/unified/`. Expand **Advanced settings** and paste your **connection key** into the **OAuth Client ID** field, then click **Add**.
-    <Frame>
-      <img src="/images/claude-connector-dialog.png" alt="Add custom connector dialog with URL and OAuth Client ID field" />
-    </Frame>
+    Name it **Ryze AI** and enter `https://connector.get-ryze.ai/mcp` in the **MCP server URL** field. Click **Continue** or **Add**.
   </Step>
 </Steps>
 
-## Step 3 — Verify it works
+## Step 3: Authorize access and verify
 
-Open **Customize → Connectors** and select **Ryze AI**. A connected connector shows the Ryze URL and a long list of available tools.
+In **Customize → Connectors**, choose **Ryze AI** and click **Connect**. Sign in to Ryze if prompted, choose the workspaces Claude should be able to access, then click **Allow connection**. The connector lists tools for the connected platforms in those workspaces.
 
 <Frame>
   <img src="/images/connector-connected.png" alt="Ryze AI connector connected in Claude with its tools listed" />
 </Frame>
 
-You can also test it in chat — ask Claude:
+Start a new chat and ask Claude:
 
 > list my ad accounts
 
-If it returns your accounts, you're done. If it stalls, see the [FAQ](/connect/faq).
+If Claude lists your accounts, the connection is ready. If the request stalls, see the [FAQ](/connect/faq).

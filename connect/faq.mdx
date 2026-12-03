@@ -7,19 +7,19 @@ description: "Common questions about connecting, accounts, platforms, and your a
 
 <AccordionGroup>
   <Accordion title="The connector shows 'server is disconnected'">
-    Remove the connector in Claude, then re-add it with the URL `https://mcp.get-ryze.ai/mcp/unified/`. If it still shows disconnected, [contact support](/help/contact) with the email on your Ryze account and roughly when it happened — we track timeout errors and can look into yours.
+    Remove the Ryze connector in Claude and [add it again](/connect/claude) using `https://connector.get-ryze.ai/mcp`. Authorize the connection again and try in a new chat. If it still shows disconnected, [contact support](/help/contact).
   </Accordion>
-  <Accordion title="It works in Claude Desktop but not on the web">
-    This is expected. **Claude Desktop** is the most reliable environment today; the web connector can time out. If you hit timeouts on claude.ai, switch to Desktop.
+  <Accordion title="What can I do if the connector times out?">
+    Try in a new chat. If it still times out, remove the connector and [set it up again](/connect/claude).
   </Accordion>
   <Accordion title="The setup screen doesn't match the steps">
-    Claude's UI changes faster than screenshots. [Send us a screenshot](/help/contact) of where you're stuck (or describe what you see vs. the guide) and we'll reply with the current steps.
+    If Claude's settings look different, [send us a screenshot](/help/contact) or describe what you see. We'll share the current steps.
   </Accordion>
-  <Accordion title="I didn't receive my connection key by email">
-    You don't need to wait for an email — generate one yourself from the **Ryze MCP (Claude Connector)** section at [app.get-ryze.ai/integrations](https://app.get-ryze.ai/integrations). If you'd still like us to look into it, [contact support](/help/contact) with the email on your Ryze account.
+  <Accordion title="Do I need a connection key for Claude?">
+    The Claude connector uses browser authorization. Add [Ryze AI from Claude's directory](https://claude.ai/directory/ryze-ai), or use the custom connector URL `https://connector.get-ryze.ai/mcp`. Then sign in to Ryze, select your workspaces, and click **Allow connection**.
   </Accordion>
   <Accordion title="How do I confirm the connection is working?">
-    In Claude, open **Customize → Connectors** and select **Ryze AI** — a connected connector lists its available tools. You can also ask Claude to "list my ad accounts"; if it returns them, you're connected. Full walkthrough: [Connect to Claude](/connect/claude).
+    In Claude, open **Customize → Connectors** and select **Ryze AI** - a connected connector lists its available tools. In a new chat, ask Claude to list your ad accounts. Full walkthrough: [Connect to Claude](/connect/claude).
   </Accordion>
 </AccordionGroup>
 
@@ -27,19 +27,19 @@ description: "Common questions about connecting, accounts, platforms, and your a
 
 <AccordionGroup>
   <Accordion title="Some Meta accounts aren't selectable in Claude">
-    The connector may have reconnected with a narrower permission scope than the web app. [Contact support](/help/contact) with the email on your Ryze account and which accounts are missing, and we'll resync the permissions.
+    The connector may have fewer permissions than the web app after reconnecting. [Contact support](/help/contact) with the email on your Ryze account and which accounts are missing, and we'll resync the permissions.
   </Accordion>
   <Accordion title="A new Google Ads sub-account shows in the dashboard but not in Claude">
-    New sub-accounts can lag the connector's account list. Reconnect the connector first; if it's still missing, [contact support](/help/contact) with the email on your Ryze account and the customer ID, and we'll force a re-discovery.
+    New sub-accounts may take time to appear. Reconnect the connector first. If the account is still missing, [contact support](/help/contact) with your Ryze account email and the customer ID so we can refresh the list.
   </Accordion>
   <Accordion title="I reconnected but my account list didn't refresh">
-    [Contact support](/help/contact) with the email on your Ryze account and the accounts you expect to see, and we'll trigger a re-discovery.
+    [Contact support](/help/contact) with the email on your Ryze account and the accounts you expect to see, so we can refresh the list.
   </Accordion>
   <Accordion title="Can I connect a Google Ads Manager (MCC) account?">
     Yes. Connecting the manager pulls in its child accounts through the hierarchy. After connecting, ask Claude to "list my ad accounts" to confirm they all came through.
   </Accordion>
   <Accordion title="Can I connect multiple ad accounts or multiple platforms?">
-    Yes — you can connect multiple ad accounts (including different regions, e.g. UK and US) and multiple platforms (Google, Meta, TikTok and more) to a single Ryze account. [Contact support](/help/contact) if you'd like us to confirm the steps for your setup.
+    Yes - you can connect multiple ad accounts (including different regions, e.g. UK and US) and multiple platforms (Google, Meta, TikTok and more) to a single Ryze account. [Contact support](/help/contact) if you'd like us to confirm the steps for your setup.
   </Accordion>
   <Accordion title="Shopify says 'No Ryze account onboarded for [domain]'">
     Shopify sometimes hands us an internal alias (e.g. `tq72e-jx.myshopify.com`) instead of your public store domain. The integration test passes but **Connect** fails. [Contact support](/help/contact) with the email on your Ryze account and your public store domain, and we'll map it correctly.
@@ -53,18 +53,18 @@ description: "Common questions about connecting, accounts, platforms, and your a
 
 <AccordionGroup>
   <Accordion title="Reddit Ads returns a 400 on create_campaign">
-    Reads work but creating a campaign fails — that looks like a connector issue. [Contact support](/help/contact) with the email on your Ryze account and the exact fields you're sending, so we can reproduce and fix it.
+    If reports work but campaign creation fails, there may be a connector issue. [Contact support](/help/contact) with the email on your Ryze account and the exact fields you're sending, so we can reproduce and fix it.
   </Accordion>
   <Accordion title="Microsoft Ads fails with a bingads library error">
-    We shipped a fix for this. If you're still hitting it, [contact support](/help/contact) with the email on your Ryze account and we'll confirm you're on the fixed version.
+    We released a fix. If the error continues, [contact support](/help/contact) with the email on your Ryze account and we'll confirm you're on the fixed version.
   </Accordion>
   <Accordion title="TikTok connection is broken / create errors">
-    We fixed a batch of TikTok create errors. If it's still acting up, [contact support](/help/contact) with the email on your Ryze account and the exact error or tool, and we'll confirm or escalate.
+    We released a fix for several TikTok creation errors. If the error continues, [contact support](/help/contact) with the email on your Ryze account and the exact error or tool, and we'll confirm or escalate.
   </Accordion>
   <Accordion title="Performance Max shows 'below-minimum' asset groups">
     We shipped a fix that populates Performance Max asset groups in one atomic batch. If you still see it, [contact support](/help/contact) with the email on your Ryze account and the campaign.
   </Accordion>
   <Accordion title="My Google Ads stopped converting after I started using Ryze">
-    Ryze has no code path that disables conversion tracking, so this needs a look at your specific tracking and campaign settings. [Contact support](/help/contact) with the email on your Ryze account and we'll dig in as a priority.
+    Ryze does not disable conversion tracking. We can review your tracking and campaign settings to find the cause. [Contact support](/help/contact) with the email on your Ryze account and we'll prioritize the issue.
   </Accordion>
 </AccordionGroup>

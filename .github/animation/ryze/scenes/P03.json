@@ -1,0 +1,48 @@
+{
+  "id": "P03",
+  "title": "Find the Claude setup guide",
+  "prompt": "Where is the Claude connector guide?",
+  "left_title": "Browse the source files",
+  "right_title": "Use the help center",
+  "left_steps": [
+    "Open the documentation tree",
+    "Find the connect folder",
+    "Read the Claude setup guide"
+  ],
+  "right_steps": [
+    "Open the Claude connection guide",
+    "Review the setup and verification steps"
+  ],
+  "left_note": "Guide source in the repository.",
+  "right_note": "Documented route. No account actions shown.",
+  "right_kind": "related",
+  "result_title": "Claude setup guide",
+  "rows": [
+    [
+      "Setup",
+      "Add the connector"
+    ],
+    [
+      "Final step",
+      "Verify it works"
+    ]
+  ],
+  "evidence": "connect/claude.mdx; docs.json",
+  "icon": "logo-sq.png",
+  "result_caption": "Ryze documentation",
+  "left_action": "manual",
+  "files": [],
+  "left_origin": "GitHub · docs tree",
+  "left_target": "connect/claude.mdx",
+  "left_button": "Open Claude guide",
+  "right_actor": "Ryze Help Center",
+  "right_state": "Guide available",
+  "right_button": "Open Claude setup",
+  "right_progress": "Opening the setup guide…",
+  "right_done": "Setup and verification steps",
+  "right_workflow": "help",
+  "right_platform": "Ryze Help Center",
+  "right_prompt": "Open the Claude connection guide",
+  "right_connect_button": "Open Ryze guide",
+  "right_result_context": "Setup guide"
+}
