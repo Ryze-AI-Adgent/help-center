@@ -21,7 +21,7 @@
 
 ## Workflow preview
 
-<!-- RYZE_VIDEO_ATTACHMENT -->
+https://github.com/user-attachments/assets/1a1cadc1-cf9f-44b9-9982-d4d544f4777f
 
 <p align="center"><img src="assets/features/skill-and-ryze.gif" width="1280" height="640" alt="Ryze AI Help Center workflow comparison"></p>
 
